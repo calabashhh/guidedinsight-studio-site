@@ -1,0 +1,666 @@
+{
+  "window": "19\u201326 October 2026 (US Eastern)",
+  "tracksSha256": "62c27296ccabce5c88d6d0853979c02874638efa68e5727f7b1daddd763d803c",
+  "eligibleTracks": 81,
+  "completeTracks": 70,
+  "excludedPartialTracks": 11,
+  "medianStraightness": 0.64480105,
+  "rows": [
+    {
+      "wmo": "1301819",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 113.61909,
+      "net_displacement_km": 68.49331,
+      "straightness": 0.6028328
+    },
+    {
+      "wmo": "1301823",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 131.23661,
+      "net_displacement_km": 96.15581,
+      "straightness": 0.7326904
+    },
+    {
+      "wmo": "1801716",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 131.69006,
+      "net_displacement_km": 106.28832,
+      "straightness": 0.8071097
+    },
+    {
+      "wmo": "2802010",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 213.61107,
+      "net_displacement_km": 167.41257,
+      "straightness": 0.7837261
+    },
+    {
+      "wmo": "2802012",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 123.20017,
+      "net_displacement_km": 76.08041,
+      "straightness": 0.6175349
+    },
+    {
+      "wmo": "3801596",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 159.22583,
+      "net_displacement_km": 114.81376,
+      "straightness": 0.721075
+    },
+    {
+      "wmo": "3801598",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 144.01945,
+      "net_displacement_km": 113.82743,
+      "straightness": 0.7903615
+    },
+    {
+      "wmo": "3801607",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 201.98798,
+      "net_displacement_km": 157.26184,
+      "straightness": 0.7785703
+    },
+    {
+      "wmo": "3801612",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 173.68899,
+      "net_displacement_km": 129.86415,
+      "straightness": 0.7476821
+    },
+    {
+      "wmo": "4101726",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 0.12956,
+      "net_displacement_km": 0.00997,
+      "straightness": 0.0769528
+    },
+    {
+      "wmo": "4101727",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 244.47459,
+      "net_displacement_km": 43.06457,
+      "straightness": 0.1761515
+    },
+    {
+      "wmo": "4101728",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 103.15025,
+      "net_displacement_km": 53.30349,
+      "straightness": 0.5167558
+    },
+    {
+      "wmo": "4101729",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 148.34587,
+      "net_displacement_km": 113.84369,
+      "straightness": 0.7674207
+    },
+    {
+      "wmo": "4101858",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 140.82292,
+      "net_displacement_km": 99.25007,
+      "straightness": 0.7047863
+    },
+    {
+      "wmo": "4101863",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 191.8836,
+      "net_displacement_km": 13.23264,
+      "straightness": 0.0689618
+    },
+    {
+      "wmo": "4101870",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 120.87006,
+      "net_displacement_km": 93.44116,
+      "straightness": 0.7730712
+    },
+    {
+      "wmo": "4101875",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 90.8458,
+      "net_displacement_km": 27.75484,
+      "straightness": 0.3055159
+    },
+    {
+      "wmo": "4101884",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 178.98537,
+      "net_displacement_km": 115.84828,
+      "straightness": 0.64725
+    },
+    {
+      "wmo": "4401584",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 243.04992,
+      "net_displacement_km": 194.15382,
+      "straightness": 0.7988228
+    },
+    {
+      "wmo": "4401657",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T17:59:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 164.83818,
+      "net_displacement_km": 125.33996,
+      "straightness": 0.7603818
+    },
+    {
+      "wmo": "4402744",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 140.92508,
+      "net_displacement_km": 113.54436,
+      "straightness": 0.8057073
+    },
+    {
+      "wmo": "4402752",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 232.23246,
+      "net_displacement_km": 53.06924,
+      "straightness": 0.2285178
+    },
+    {
+      "wmo": "4403568",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 201.03335,
+      "net_displacement_km": 145.48925,
+      "straightness": 0.723707
+    },
+    {
+      "wmo": "4804127",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 95.11421,
+      "net_displacement_km": 45.77005,
+      "straightness": 0.4812115
+    },
+    {
+      "wmo": "4804311",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 154.81048,
+      "net_displacement_km": 101.31455,
+      "straightness": 0.6544425
+    },
+    {
+      "wmo": "5401606",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T17:59:00+00:00",
+      "sampled_distance_km": 308.95751,
+      "net_displacement_km": 294.52861,
+      "straightness": 0.9532981
+    },
+    {
+      "wmo": "5801996",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 262.64968,
+      "net_displacement_km": 103.09359,
+      "straightness": 0.3925137
+    },
+    {
+      "wmo": "5802011",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 74.73076,
+      "net_displacement_km": 49.08266,
+      "straightness": 0.6567933
+    },
+    {
+      "wmo": "5802118",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 85.48106,
+      "net_displacement_km": 13.71317,
+      "straightness": 0.1604235
+    },
+    {
+      "wmo": "5802319",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 208.18522,
+      "net_displacement_km": 183.96732,
+      "straightness": 0.8836714
+    },
+    {
+      "wmo": "6202598",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 228.98736,
+      "net_displacement_km": 185.79837,
+      "straightness": 0.8113914
+    },
+    {
+      "wmo": "6203615",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 159.56669,
+      "net_displacement_km": 122.42941,
+      "straightness": 0.7672617
+    },
+    {
+      "wmo": "6203639",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 98.24779,
+      "net_displacement_km": 40.29274,
+      "straightness": 0.4101134
+    },
+    {
+      "wmo": "6203672",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 143.77732,
+      "net_displacement_km": 114.40265,
+      "straightness": 0.7956933
+    },
+    {
+      "wmo": "6203681",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 108.23645,
+      "net_displacement_km": 19.29963,
+      "straightness": 0.1783099
+    },
+    {
+      "wmo": "6203682",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 100.38337,
+      "net_displacement_km": 67.80457,
+      "straightness": 0.6754562
+    },
+    {
+      "wmo": "6203683",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 105.81922,
+      "net_displacement_km": 61.93431,
+      "straightness": 0.5852841
+    },
+    {
+      "wmo": "6203685",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 469.00027,
+      "net_displacement_km": 295.16142,
+      "straightness": 0.6293417
+    },
+    {
+      "wmo": "6203686",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 117.90525,
+      "net_displacement_km": 69.64047,
+      "straightness": 0.5906477
+    },
+    {
+      "wmo": "6204537",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 466.33749,
+      "net_displacement_km": 187.31902,
+      "straightness": 0.4016812
+    },
+    {
+      "wmo": "6801923",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 358.39046,
+      "net_displacement_km": 139.95598,
+      "straightness": 0.3905126
+    },
+    {
+      "wmo": "6801929",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 182.52282,
+      "net_displacement_km": 134.75319,
+      "straightness": 0.7382813
+    },
+    {
+      "wmo": "7801697",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 72.05368,
+      "net_displacement_km": 44.7319,
+      "straightness": 0.6208135
+    },
+    {
+      "wmo": "7801755",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 70.25861,
+      "net_displacement_km": 33.06647,
+      "straightness": 0.4706394
+    },
+    {
+      "wmo": "7810120",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 95.07628,
+      "net_displacement_km": 64.45409,
+      "straightness": 0.6779198
+    },
+    {
+      "wmo": "7810121",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 641.34452,
+      "net_displacement_km": 29.25251,
+      "straightness": 0.0456112
+    },
+    {
+      "wmo": "7810124",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 109.54662,
+      "net_displacement_km": 79.36114,
+      "straightness": 0.7244508
+    },
+    {
+      "wmo": "7810164",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 110.75965,
+      "net_displacement_km": 21.86606,
+      "straightness": 0.197419
+    },
+    {
+      "wmo": "7810181",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 179.69357,
+      "net_displacement_km": 168.38359,
+      "straightness": 0.9370596
+    },
+    {
+      "wmo": "7810182",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 0.39888,
+      "net_displacement_km": 0.02017,
+      "straightness": 0.0505666
+    },
+    {
+      "wmo": "7810187",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 133.15807,
+      "net_displacement_km": 107.25774,
+      "straightness": 0.8054918
+    },
+    {
+      "wmo": "7810637",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 543.95201,
+      "net_displacement_km": 191.69428,
+      "straightness": 0.3524103
+    },
+    {
+      "wmo": "7810641",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 339.50221,
+      "net_displacement_km": 86.96858,
+      "straightness": 0.256165
+    },
+    {
+      "wmo": "7810643",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 27.84957,
+      "net_displacement_km": 11.20928,
+      "straightness": 0.4024938
+    },
+    {
+      "wmo": "7810644",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 478.23209,
+      "net_displacement_km": 398.297,
+      "straightness": 0.8328529
+    },
+    {
+      "wmo": "7810645",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 120.35959,
+      "net_displacement_km": 21.6172,
+      "straightness": 0.1796051
+    },
+    {
+      "wmo": "7810650",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 214.38663,
+      "net_displacement_km": 54.8457,
+      "straightness": 0.2558261
+    },
+    {
+      "wmo": "7810651",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 101.37826,
+      "net_displacement_km": 88.70066,
+      "straightness": 0.8749475
+    },
+    {
+      "wmo": "7810732",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 228.78551,
+      "net_displacement_km": 185.68091,
+      "straightness": 0.8115938
+    },
+    {
+      "wmo": "7810765",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 419.51717,
+      "net_displacement_km": 144.98714,
+      "straightness": 0.3456048
+    },
+    {
+      "wmo": "7810770",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 121.33111,
+      "net_displacement_km": 105.68444,
+      "straightness": 0.8710416
+    },
+    {
+      "wmo": "7810771",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 156.21204,
+      "net_displacement_km": 76.16104,
+      "straightness": 0.4875491
+    },
+    {
+      "wmo": "7810954",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T17:04:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 152.49176,
+      "net_displacement_km": 106.35435,
+      "straightness": 0.6974433
+    },
+    {
+      "wmo": "7810955",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T17:04:00+00:00",
+      "sampled_distance_km": 174.54757,
+      "net_displacement_km": 88.7243,
+      "straightness": 0.5083101
+    },
+    {
+      "wmo": "7810957",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T17:00:00+00:00",
+      "sampled_distance_km": 122.15834,
+      "net_displacement_km": 103.52081,
+      "straightness": 0.8474314
+    },
+    {
+      "wmo": "7810959",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 412.03543,
+      "net_displacement_km": 22.72156,
+      "straightness": 0.0551447
+    },
+    {
+      "wmo": "7810960",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T17:01:00+00:00",
+      "last_observation_utc": "2026-10-26T17:04:00+00:00",
+      "sampled_distance_km": 122.47927,
+      "net_displacement_km": 82.26647,
+      "straightness": 0.6716767
+    },
+    {
+      "wmo": "7810961",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 189.02286,
+      "net_displacement_km": 121.41923,
+      "straightness": 0.6423521
+    },
+    {
+      "wmo": "7810985",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 86.12171,
+      "net_displacement_km": 30.23528,
+      "straightness": 0.3510762
+    },
+    {
+      "wmo": "7894597",
+      "samples": 29,
+      "first_observation_utc": "2026-10-19T18:00:00+00:00",
+      "last_observation_utc": "2026-10-26T18:00:00+00:00",
+      "sampled_distance_km": 354.72358,
+      "net_displacement_km": 145.4513,
+      "straightness": 0.4100412
+    }
+  ],
+  "collection": {
+    "provenance": "Collector status output supplied by Alex Broz on 15 December 2026; poll logs and database have not been independently audited here.",
+    "reportSha256": "d90a06905f7951c7e8399b6766a9cb303b019a53d6d40cba81344d4eca3333e4",
+    "generatedAt": "2026-12-15T01:39:14+00:00",
+    "session": {
+      "id": 1,
+      "started_at": "2026-10-27T03:14:28+00:00",
+      "expires_at": "2026-11-03T03:14:28+00:00"
+    },
+    "state": "completed",
+    "attempts": 168,
+    "successfulResponses": 168,
+    "postBootstrapSuccesses": 167,
+    "batchesWithNewFixes": 149,
+    "firstSeenDelay": {
+      "n": 14485,
+      "median": 2.2866666666666666,
+      "p90": 4.293888888888889
+    },
+    "snapshotAge": {
+      "median": 1.2894444444444444,
+      "p90": 3.3068333333333335
+    },
+    "uniqueFixes": 20603,
+    "latestObservation": "2026-11-02T23:59:00+00:00"
+  }
+}
